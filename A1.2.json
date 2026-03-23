@@ -1,0 +1,3282 @@
+[
+  {
+    "lektion": "7.0",
+    "word": "Arbeit und Beruf",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Arbeitsalltag (Sg.)",
+    "meaning": "Công việc hàng ngày"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Bäcker,-",
+    "meaning": "Thợ nướng bánh"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Zahnarzt, -ä,e",
+    "meaning": "Nha sĩ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Hausmeister, -",
+    "meaning": "Quản gia, giúp việc"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Mitarbeiter, -",
+    "meaning": "Đồng nghiệp"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Mitarbeiterin, -nen",
+    "meaning": "Đồng nghiệp nữ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Praktikkum, Praktika",
+    "meaning": "thực tập"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Bericht, -e",
+    "meaning": "Bản báo cáo"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Präsentation, -en",
+    "meaning": "Bài thuyết trình"
+  },
+  {
+    "lektion": "7.0",
+    "word": "erklären",
+    "meaning": "giải thích"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Fehler, -",
+    "meaning": "Lỗi"
+  },
+  {
+    "lektion": "7.0",
+    "word": "korrigieren",
+    "meaning": "Sửa lỗi"
+  },
+  {
+    "lektion": "7.0",
+    "word": "interessieren",
+    "meaning": "Hứng thú"
+  },
+  {
+    "lektion": "7.0",
+    "word": "diskutieren",
+    "meaning": "Tranh luận"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Pause, -n",
+    "meaning": "giờ nghỉ giải lao"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Urlaub, -e",
+    "meaning": "Kì nghỉ phép"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Medien",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Medien (Pl.)",
+    "meaning": "Phương tiện truyền thông"
+  },
+  {
+    "lektion": "7.0",
+    "word": "hochfahren, er fährt hoch",
+    "meaning": "khởi động (máy tính)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "anmachen",
+    "meaning": "bật, mở (thiết bị)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "ausmachen",
+    "meaning": "tắt (đèn)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Datei, -en",
+    "meaning": "Dữ liệu"
+  },
+  {
+    "lektion": "7.0",
+    "word": "öffnen",
+    "meaning": "mở"
+  },
+  {
+    "lektion": "7.0",
+    "word": "speichern",
+    "meaning": "lưu trữ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "drucken",
+    "meaning": "in"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Drucker, -",
+    "meaning": "Máy in"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Passwort, -ö,er",
+    "meaning": "Mật khẩu"
+  },
+  {
+    "lektion": "7.0",
+    "word": "eingeben, er gibt ein",
+    "meaning": "Nhập (mật khẩu)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Blog, -s",
+    "meaning": "Nhật ký hàng ngày"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Akku, -s",
+    "meaning": "Ắc quy, pin"
+  },
+  {
+    "lektion": "7.0",
+    "word": "leer",
+    "meaning": "trống rỗng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das WLAN (Sg.)",
+    "meaning": "Mạng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Netz, -e",
+    "meaning": "Mạng lưới"
+  },
+  {
+    "lektion": "7.0",
+    "word": "offline",
+    "meaning": "không hoạt động (mạng)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "in der Bank",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Bank, -en",
+    "meaning": "Ngân hàng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Automat,-en",
+    "meaning": "Máy rút tiền"
+  },
+  {
+    "lektion": "7.0",
+    "word": "holen",
+    "meaning": "rút (tiền)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Konto, Konten",
+    "meaning": "Tài khoản"
+  },
+  {
+    "lektion": "7.0",
+    "word": "überweisen",
+    "meaning": "chuyển tiền"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Kontonummer, -n",
+    "meaning": "Số tài khoản"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Kreditkarte, -n",
+    "meaning": "Thẻ tín dụng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "bar ( Zahlen Sie bar der mit Karte)",
+    "meaning": "Tiền mặt"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Briefe schreiben",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Brief, -e",
+    "meaning": "Thư"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Post (Sg.)",
+    "meaning": "Bưu điện"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Absender, -",
+    "meaning": "Người gửi"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Empfänger, -",
+    "meaning": "Người nhận"
+  },
+  {
+    "lektion": "7.0",
+    "word": "an",
+    "meaning": "Đến (ai)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Sehr geehrte Damen und Herren,...",
+    "meaning": "Kính gửi quý ông và quý bà"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Mit freundlichen Grüßen",
+    "meaning": "Thân mến"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Unterschrift, -en",
+    "meaning": "Chữ ký"
+  },
+  {
+    "lektion": "7.0",
+    "word": "im Club",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Mitglied, -er",
+    "meaning": "Thành viên, hội viên"
+  },
+  {
+    "lektion": "7.0",
+    "word": "kennennlernen",
+    "meaning": "Làm quen"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Kontakt, -e",
+    "meaning": "Liên hệ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Lied, -er",
+    "meaning": "Bài hát"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Musikgruppe, -n",
+    "meaning": "Nhóm nhạc"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Spezialität, -en",
+    "meaning": "Đặc sản, chuyên môn"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Small Talk machen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Small Talk, -s",
+    "meaning": "Cuộc trò chuyện nhỏ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "reden",
+    "meaning": "Trò chuyện"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Leben, -",
+    "meaning": "Cuộc sống"
+  },
+  {
+    "lektion": "7.0",
+    "word": "aktuell",
+    "meaning": "Đúng mốt, nóng hổi"
+  },
+  {
+    "lektion": "7.0",
+    "word": "neutral",
+    "meaning": "Trung lập"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Aufzug, -ü,e",
+    "meaning": "Thang máy"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Politik (Sg.)",
+    "meaning": "Chính trị"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Serie, -n",
+    "meaning": "Phim nhiều tập, phim bộ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Religion, -en",
+    "meaning": "Tôn giáo , đạo"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die meisten",
+    "meaning": "đa số, đa phần"
+  },
+  {
+    "lektion": "7.0",
+    "word": "langweilig",
+    "meaning": "nhàm chán"
+  },
+  {
+    "lektion": "7.0",
+    "word": "heiß",
+    "meaning": "nóng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "schrecklich",
+    "meaning": "khủng khiếp"
+  },
+  {
+    "lektion": "7.0",
+    "word": "oder",
+    "meaning": "hoặc là, hay là"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Alles klar.",
+    "meaning": "đã rõ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "So ein Zufall!",
+    "meaning": "thật là trùng hợp, tình cờ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "Bis dann!",
+    "meaning": "Hẹn gặp lại !"
+  },
+  {
+    "lektion": "7.0",
+    "word": "andere wichtige Wörter und Wendungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "7.0",
+    "word": "doch",
+    "meaning": "có chứ (phủ định lại sự phủ định trong câu hỏi)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der/die Erwachsene, -n",
+    "meaning": "Người trưởng thành, người lớn"
+  },
+  {
+    "lektion": "7.0",
+    "word": "nach Hause",
+    "meaning": "về nhà"
+  },
+  {
+    "lektion": "7.0",
+    "word": "der Nachbar, -n",
+    "meaning": "hàng xóm"
+  },
+  {
+    "lektion": "7.0",
+    "word": "die Nachbarin, -nen",
+    "meaning": "hàng xóm nữ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Paket, -e",
+    "meaning": "gói, bưu kiện"
+  },
+  {
+    "lektion": "7.0",
+    "word": "annehmen, er nimmt an",
+    "meaning": "nhận (bưu kiện)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "das Sprachinstitut, -e",
+    "meaning": "Viện ngôn ngữ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "bedeuten",
+    "meaning": "nghĩa là"
+  },
+  {
+    "lektion": "7.0",
+    "word": "dauern",
+    "meaning": "kéo dài"
+  },
+  {
+    "lektion": "7.0",
+    "word": "bleiben",
+    "meaning": "ở lại"
+  },
+  {
+    "lektion": "7.0",
+    "word": "denken",
+    "meaning": "nghĩ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "mitnehmen",
+    "meaning": "mang theo, cho ai đi cùng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "verwenden",
+    "meaning": "dùng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "anders",
+    "meaning": "khác"
+  },
+  {
+    "lektion": "7.0",
+    "word": "beliebt",
+    "meaning": "phổ biến, được ưa thích"
+  },
+  {
+    "lektion": "7.0",
+    "word": "leicht",
+    "meaning": "dễ, nhẹ"
+  },
+  {
+    "lektion": "7.0",
+    "word": "schwer",
+    "meaning": "khó, nặng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "gar",
+    "meaning": "chẳng (tương đối)"
+  },
+  {
+    "lektion": "7.0",
+    "word": "eigentlich",
+    "meaning": "thực ra"
+  },
+  {
+    "lektion": "7.0",
+    "word": "endlich",
+    "meaning": "cuối cùng"
+  },
+  {
+    "lektion": "7.0",
+    "word": "gestern",
+    "meaning": "hôm qua"
+  },
+  {
+    "lektion": "7.0",
+    "word": "später",
+    "meaning": "sau này, sau đó, muộn hơn"
+  },
+  {
+    "lektion": "7.0",
+    "word": "wohin",
+    "meaning": "đến đâu"
+  },
+  {
+    "lektion": "7.0",
+    "word": "zu",
+    "meaning": "đến"
+  },
+  {
+    "lektion": "8.0",
+    "word": "fit und gesund",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "fit",
+    "meaning": "(cơ thể) đầy đặn, khỏe mạnh"
+  },
+  {
+    "lektion": "8.0",
+    "word": "sportlich",
+    "meaning": "tính thể thao"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Sportlerin, -nen",
+    "meaning": "vận động viên nữ"
+  },
+  {
+    "lektion": "8.0",
+    "word": "gesund leben",
+    "meaning": "sống khỏe mạnh"
+  },
+  {
+    "lektion": "8.0",
+    "word": "anziehen",
+    "meaning": "mặc (quần áo)"
+  },
+  {
+    "lektion": "8.0",
+    "word": "weitermachen",
+    "meaning": "tiếp tục làm"
+  },
+  {
+    "lektion": "8.0",
+    "word": "schaffen",
+    "meaning": "tạo nên, làm được"
+  },
+  {
+    "lektion": "8.0",
+    "word": "egal",
+    "meaning": "kệ, không sao, không quan trọng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "regelmäßig",
+    "meaning": "đều đặn"
+  },
+  {
+    "lektion": "8.0",
+    "word": "täglich",
+    "meaning": "hàng ngày"
+  },
+  {
+    "lektion": "8.0",
+    "word": "faul",
+    "meaning": "lười"
+  },
+  {
+    "lektion": "8.0",
+    "word": "aktiv",
+    "meaning": "tích cực, hăng hái"
+  },
+  {
+    "lektion": "8.0",
+    "word": "gefährlich",
+    "meaning": "nguy hiểm"
+  },
+  {
+    "lektion": "8.0",
+    "word": "müde",
+    "meaning": "mệt"
+  },
+  {
+    "lektion": "8.0",
+    "word": "hungrig",
+    "meaning": "đói"
+  },
+  {
+    "lektion": "8.0",
+    "word": "richtig",
+    "meaning": "đúng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "vergessen",
+    "meaning": "quên"
+  },
+  {
+    "lektion": "8.0",
+    "word": "vermissen",
+    "meaning": "nhớ"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Süßigkeit, -en",
+    "meaning": "đồ ngọt"
+  },
+  {
+    "lektion": "8.0",
+    "word": "mindestens",
+    "meaning": "tối thiểu, ít nhất"
+  },
+  {
+    "lektion": "8.0",
+    "word": "persönliche Angaben",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Alter (Sg.)",
+    "meaning": "tuổi,tuổi già"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Größe, -n",
+    "meaning": "kích cỡ, số, cỡ"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Gewicht (Sg.)",
+    "meaning": "trọng lượng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "wiegen",
+    "meaning": "nặng, cân"
+  },
+  {
+    "lektion": "8.0",
+    "word": "schwer",
+    "meaning": "khó"
+  },
+  {
+    "lektion": "8.0",
+    "word": "Körperteile",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Körper, -",
+    "meaning": "cơ thể"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Kopf, -ö,e",
+    "meaning": "đầu"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Hals, -ä,e",
+    "meaning": "cổ"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Bauch, -ä,e",
+    "meaning": "bụng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Rücken, -",
+    "meaning": "lưng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Arm, -e",
+    "meaning": "cánh tay"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Hand, -ä,e",
+    "meaning": "bàn tay"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Finger, -",
+    "meaning": "ngón tay"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Bein, -e",
+    "meaning": "chân"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Knie, -",
+    "meaning": "đầu gối"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Fuß, - ü,e",
+    "meaning": "bàn chân"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Gesicht, -er",
+    "meaning": "mặt"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Mund, -ü,er",
+    "meaning": "miệng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Zahn, - ä,e",
+    "meaning": "răng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Auge, -n",
+    "meaning": "mắt"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Ohr, -en",
+    "meaning": "tai"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Nase, -n",
+    "meaning": "mũi"
+  },
+  {
+    "lektion": "8.0",
+    "word": "riechen",
+    "meaning": "ngửi, có mùi"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Haar, -e",
+    "meaning": "tóc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "nach dem Unfall",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Unfall, - ä,e",
+    "meaning": "tai nạn"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der/die Verletze, -n",
+    "meaning": "người bị thương"
+  },
+  {
+    "lektion": "8.0",
+    "word": "verletzt",
+    "meaning": "bị thương"
+  },
+  {
+    "lektion": "8.0",
+    "word": "wehtun",
+    "meaning": "đau"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Schmerz, -en",
+    "meaning": "cơn đau"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Wunde, -n",
+    "meaning": "vết thương"
+  },
+  {
+    "lektion": "8.0",
+    "word": "sauber machen",
+    "meaning": "làm sạch"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Verbband, -ä,e",
+    "meaning": "băng gạc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Pflaster, -",
+    "meaning": "băng dán cá nhân"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Salbe, -",
+    "meaning": "thuốc mỡ, gel bôi"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Rezept, -e",
+    "meaning": "đơn thuốc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "bekommen",
+    "meaning": "nhận"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Apotheke, -n",
+    "meaning": "tiệm thuốc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "bewegen",
+    "meaning": "chuyển động, lay động"
+  },
+  {
+    "lektion": "8.0",
+    "word": "sollen",
+    "meaning": "nên, cần, phải"
+  },
+  {
+    "lektion": "8.0",
+    "word": "Gute Besserung!",
+    "meaning": "Mau hồi phục!"
+  },
+  {
+    "lektion": "8.0",
+    "word": "Besuch beim Arzt",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Doktor, -en",
+    "meaning": "Bác sĩ"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Krankheit, -en",
+    "meaning": "Bệnh"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Schnupfen, -",
+    "meaning": "Bệnh sổ mũi"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Fieber (Sg.)",
+    "meaning": "Sốt"
+  },
+  {
+    "lektion": "8.0",
+    "word": "Husten",
+    "meaning": "Ho"
+  },
+  {
+    "lektion": "8.0",
+    "word": "erkältet sein",
+    "meaning": "bị cảm lạnh"
+  },
+  {
+    "lektion": "8.0",
+    "word": "total",
+    "meaning": "hoàn toàn"
+  },
+  {
+    "lektion": "8.0",
+    "word": "schlecht",
+    "meaning": "tồi tệ, xấu"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die... schmerzen (Pl.)",
+    "meaning": "đau..."
+  },
+  {
+    "lektion": "8.0",
+    "word": "dürfen",
+    "meaning": "được phép, được"
+  },
+  {
+    "lektion": "8.0",
+    "word": "erlaubt",
+    "meaning": "được phép"
+  },
+  {
+    "lektion": "8.0",
+    "word": "verboten",
+    "meaning": "cấm"
+  },
+  {
+    "lektion": "8.0",
+    "word": "rauchen",
+    "meaning": "hút thuốc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "ein Medikament nehmen",
+    "meaning": "uống thuốc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Tablette, -n",
+    "meaning": "thuốc (viên)"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Saft, -ä,e",
+    "meaning": "nước ép"
+  },
+  {
+    "lektion": "8.0",
+    "word": "gegen",
+    "meaning": "chống lại"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Tropfen, -",
+    "meaning": "thuốc giọt"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Spritze, -n",
+    "meaning": "ống tiêm"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Hausmittel, -",
+    "meaning": "thuốc dân gian"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Kontrolle, -n",
+    "meaning": "sự kiểm tra"
+  },
+  {
+    "lektion": "8.0",
+    "word": "Danke für Ihre Hilfe!",
+    "meaning": "Cảm ơn vì sự giúp đỡ của Ngài!"
+  },
+  {
+    "lektion": "8.0",
+    "word": "im Krankenhaus",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Notarzt, -ä,e",
+    "meaning": "Bác sĩ cấp cứu"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Physiotherapeutin, -nen",
+    "meaning": "Bác sĩ vật lý trị liệu"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Übung, -en",
+    "meaning": "Sự tập luyện, bài tập"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Krankenpfleger, -",
+    "meaning": "Điều dưỡng viên"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Laborantin, -nen",
+    "meaning": "Trợ lý phòng thí nghiệm"
+  },
+  {
+    "lektion": "8.0",
+    "word": "untersuchen",
+    "meaning": "Nghiên cứu, khám, kiểm tra"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Blut (Sg.)",
+    "meaning": "Máu"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Ergebnis, -se",
+    "meaning": "Kết quả"
+  },
+  {
+    "lektion": "8.0",
+    "word": "anstrengend",
+    "meaning": "Khó khăn, nặng nhọc, vất vả"
+  },
+  {
+    "lektion": "8.0",
+    "word": "im Kurs",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "wiederholen",
+    "meaning": "Nhắc lại"
+  },
+  {
+    "lektion": "8.0",
+    "word": "aufschreiben",
+    "meaning": "Ghi chú, ghi chép"
+  },
+  {
+    "lektion": "8.0",
+    "word": "vorlesen",
+    "meaning": "Đọc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "aufmachen",
+    "meaning": "mở (cái gì)"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Tafel",
+    "meaning": "bảng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Fenster",
+    "meaning": "cửa sổ"
+  },
+  {
+    "lektion": "8.0",
+    "word": "leise",
+    "meaning": "khẽ, yên lặng"
+  },
+  {
+    "lektion": "8.0",
+    "word": "ruhig",
+    "meaning": "yên bình, thanh tĩnh"
+  },
+  {
+    "lektion": "8.0",
+    "word": "andere wichtige Wörter und Wendungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die Freizeit (Sg.)",
+    "meaning": "thời gian rảnh"
+  },
+  {
+    "lektion": "8.0",
+    "word": "das Experiment, -e",
+    "meaning": "cuộc thí nghiệm"
+  },
+  {
+    "lektion": "8.0",
+    "word": "der Tipp, -s",
+    "meaning": "lời khuyên"
+  },
+  {
+    "lektion": "8.0",
+    "word": "jemand",
+    "meaning": "ai đó"
+  },
+  {
+    "lektion": "8.0",
+    "word": "einschlafen",
+    "meaning": "ngủ gât, ngủ thiếp đi"
+  },
+  {
+    "lektion": "8.0",
+    "word": "versuchen",
+    "meaning": "thử (làm việc gì)"
+  },
+  {
+    "lektion": "8.0",
+    "word": "baden",
+    "meaning": "tắm bồn"
+  },
+  {
+    "lektion": "8.0",
+    "word": "glücklich",
+    "meaning": "may mắn, hạnh phúc"
+  },
+  {
+    "lektion": "8.0",
+    "word": "perfekt",
+    "meaning": "hoàn hảo"
+  },
+  {
+    "lektion": "8.0",
+    "word": "sofort",
+    "meaning": "ngay lập tức"
+  },
+  {
+    "lektion": "8.0",
+    "word": "Hurra!",
+    "meaning": "hoan hô"
+  },
+  {
+    "lektion": "8.0",
+    "word": "sicher",
+    "meaning": "chắc chắn"
+  },
+  {
+    "lektion": "8.0",
+    "word": "die App, -s",
+    "meaning": "ứng dụng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "Wohnformen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Wohnung, -en",
+    "meaning": "chung cư"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Hochhaus, -ä,er",
+    "meaning": "nhà cao tầng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die WG; -s",
+    "meaning": "nhà tập thể"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Apartment, -s",
+    "meaning": "căn hộ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Reihenhaus, -ä,er",
+    "meaning": "nhà liền kề"
+  },
+  {
+    "lektion": "9.0",
+    "word": "Zimmer",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Raum, -ä,e",
+    "meaning": "phòng, không gian"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Bad, -ä,er",
+    "meaning": "nhà tắm"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Dusche, -n",
+    "meaning": "vòi hoa sen"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Flur, -e",
+    "meaning": "hành lang"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Küche, -n",
+    "meaning": "nhà bếp"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Schlafzimmer, -",
+    "meaning": "phòng ngủ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Wohnzimmer, -",
+    "meaning": "phòng khách"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Kinderzimmer, -",
+    "meaning": "phòng trẻ con"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der  Balkon, -e",
+    "meaning": "ban công"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Terasse, -n",
+    "meaning": "sân thượng, hiên"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Garten, -ä",
+    "meaning": "vườn"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Treppe",
+    "meaning": "cầu thang"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Tür, -en",
+    "meaning": "cửa"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Decke, -n",
+    "meaning": "trần nhà"
+  },
+  {
+    "lektion": "9.0",
+    "word": "eine Wohnung beschreiben",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Erdgeschoss, -e",
+    "meaning": "tầng trệt"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Stock, -ö,e",
+    "meaning": "tầng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Lage (Sg.)",
+    "meaning": "vị trí"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Nähe (Sg.)",
+    "meaning": "gần"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Zentrum, Zentren",
+    "meaning": "trung tâm"
+  },
+  {
+    "lektion": "9.0",
+    "word": "zentral",
+    "meaning": "trung tâm, trung ương"
+  },
+  {
+    "lektion": "9.0",
+    "word": "direkt",
+    "meaning": "trực tiếp, ngay gần"
+  },
+  {
+    "lektion": "9.0",
+    "word": "weit",
+    "meaning": "xa"
+  },
+  {
+    "lektion": "9.0",
+    "word": "billig",
+    "meaning": "rẻ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "günstig",
+    "meaning": "thuận tiện, thuận lợi, rẻ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "dunkel",
+    "meaning": "tối tăm"
+  },
+  {
+    "lektion": "9.0",
+    "word": "hell",
+    "meaning": "sáng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "gemütlich",
+    "meaning": "ấm cúng, thoải mái"
+  },
+  {
+    "lektion": "9.0",
+    "word": "elegant",
+    "meaning": "tao nhã, trang nhã"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Blick, -e",
+    "meaning": "tầm nhìn"
+  },
+  {
+    "lektion": "9.0",
+    "word": "aussehen",
+    "meaning": "trông, nhìn"
+  },
+  {
+    "lektion": "9.0",
+    "word": "Möbel und Geräte",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Möbel (Pl.)",
+    "meaning": "nội thất"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Gerät, -e",
+    "meaning": "thiết bị"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Lampe, -n",
+    "meaning": "đèn"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Licht, -er",
+    "meaning": "ánh sáng, đèn"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Pflanze, -n",
+    "meaning": "cây cảnh"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Regal, -e",
+    "meaning": "kệ, giá"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Schrank, -ä,e",
+    "meaning": "tủ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Schreibtisch, -e",
+    "meaning": "bàn viết, bàn làm việc"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Sessel, -",
+    "meaning": "ghế bành"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Sofa, -s",
+    "meaning": "ghế sofa"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Stuhl, -ü,e",
+    "meaning": "ghế"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Tisch, -e",
+    "meaning": "bàn"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Teppich, -e",
+    "meaning": "thảm"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Bett, -en",
+    "meaning": "giường"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Fernseher, -",
+    "meaning": "TV"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Herd, -e",
+    "meaning": "bếp"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Kaffeemaschine, -n",
+    "meaning": "máy cà phê"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Kühlschrank, - ä,e",
+    "meaning": "tủ lạnh"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Spülmaschine, -n",
+    "meaning": "máy rửa bát"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Waschmaschine, -n",
+    "meaning": "máy giặt"
+  },
+  {
+    "lektion": "9.0",
+    "word": "Umzug",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Anzeige, -n",
+    "meaning": "quảng cáo"
+  },
+  {
+    "lektion": "9.0",
+    "word": "besichtigen",
+    "meaning": "thăm quan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "unterschreiben",
+    "meaning": "ký tên"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Vertrag, -ä,e",
+    "meaning": "hợp đồng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "vermieten",
+    "meaning": "cho thuê"
+  },
+  {
+    "lektion": "9.0",
+    "word": "mieten",
+    "meaning": "thuê"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Miete, -n",
+    "meaning": "tiền thuê nhà"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Vermieter, -",
+    "meaning": "người cho thuê"
+  },
+  {
+    "lektion": "9.0",
+    "word": "packen",
+    "meaning": "xếp, đóng gói"
+  },
+  {
+    "lektion": "9.0",
+    "word": "ziehen",
+    "meaning": "chuyển"
+  },
+  {
+    "lektion": "9.0",
+    "word": "umziehen",
+    "meaning": "chuyển nhà"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Umzug, - ü,e",
+    "meaning": "việc chuyển nhà"
+  },
+  {
+    "lektion": "9.0",
+    "word": "stellen",
+    "meaning": "đặt"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Feier, -n",
+    "meaning": "buổi ăn mừng, buổi lễ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "Ortsangaben",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "hinter",
+    "meaning": "đằng sau"
+  },
+  {
+    "lektion": "9.0",
+    "word": "neben",
+    "meaning": "bên cạnh"
+  },
+  {
+    "lektion": "9.0",
+    "word": "über",
+    "meaning": "bên trên"
+  },
+  {
+    "lektion": "9.0",
+    "word": "unter",
+    "meaning": "bên dưới"
+  },
+  {
+    "lektion": "9.0",
+    "word": "zwischen",
+    "meaning": "ở giữa"
+  },
+  {
+    "lektion": "9.0",
+    "word": "Farben",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "blau",
+    "meaning": "màu xanh nước biển"
+  },
+  {
+    "lektion": "9.0",
+    "word": "braun",
+    "meaning": "màu nâu"
+  },
+  {
+    "lektion": "9.0",
+    "word": "gelb",
+    "meaning": "màu vàng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "grau",
+    "meaning": "màu xám"
+  },
+  {
+    "lektion": "9.0",
+    "word": "grün",
+    "meaning": "màu xanh lá cây"
+  },
+  {
+    "lektion": "9.0",
+    "word": "lila",
+    "meaning": "màu tím, tía"
+  },
+  {
+    "lektion": "9.0",
+    "word": "orange",
+    "meaning": "màu cam"
+  },
+  {
+    "lektion": "9.0",
+    "word": "rot",
+    "meaning": "màu đỏ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "schwarz",
+    "meaning": "màu đen"
+  },
+  {
+    "lektion": "9.0",
+    "word": "weiß",
+    "meaning": "màu trắng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "andere wichtige Wörter und Wendungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "9.0",
+    "word": "schließen",
+    "meaning": "đóng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "bald",
+    "meaning": "sớm"
+  },
+  {
+    "lektion": "9.0",
+    "word": "nie",
+    "meaning": "không bao giờ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "ein paar",
+    "meaning": "một vài"
+  },
+  {
+    "lektion": "9.0",
+    "word": "genau",
+    "meaning": "chính xác"
+  },
+  {
+    "lektion": "9.0",
+    "word": "hässlich",
+    "meaning": "xấu xí"
+  },
+  {
+    "lektion": "9.0",
+    "word": "jung",
+    "meaning": "trẻ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "zufrieden",
+    "meaning": "hài lòng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "besonders",
+    "meaning": "đặc biệt"
+  },
+  {
+    "lektion": "9.0",
+    "word": "positiv",
+    "meaning": "tích cực"
+  },
+  {
+    "lektion": "9.0",
+    "word": "negativ",
+    "meaning": "tiêu cực"
+  },
+  {
+    "lektion": "9.0",
+    "word": "oben",
+    "meaning": "ở trên"
+  },
+  {
+    "lektion": "9.0",
+    "word": "die Blume, -n",
+    "meaning": "hoa"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Baum, -ä,e",
+    "meaning": "cái cây"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Holz, -ö,e",
+    "meaning": "gỗ"
+  },
+  {
+    "lektion": "9.0",
+    "word": "das Heft, -e",
+    "meaning": "quyển vở"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Wunsch, -ü,e",
+    "meaning": "điều ước"
+  },
+  {
+    "lektion": "9.0",
+    "word": "der Glückwunsch, -ü,e",
+    "meaning": "lời chúc mừng"
+  },
+  {
+    "lektion": "9.0",
+    "word": "nicht mehr",
+    "meaning": "không còn nữa"
+  },
+  {
+    "lektion": "9.0",
+    "word": "zurzeit",
+    "meaning": "hiện tại"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Arbeit",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "arbeitlos",
+    "meaning": "thất nghiệp"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Arbeitsplatz, -ä,e",
+    "meaning": "nơi làm việc"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Stelle, -n",
+    "meaning": "vị trí, địa điểm, việc làm"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Job, -s",
+    "meaning": "công việc (làm thêm)"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Saison-Job, -s",
+    "meaning": "công việc theo mùa"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Karriere, -n",
+    "meaning": "sự nghiệp"
+  },
+  {
+    "lektion": "10.0",
+    "word": "verdienen",
+    "meaning": "kiếm tiền"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Projekt, -e",
+    "meaning": "dự án"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Aufgabe, -n",
+    "meaning": "nhiệm vụ, bài tập"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Bewerbung, -en",
+    "meaning": "đơn xin việc"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Profil, -e",
+    "meaning": "hồ sơ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Internet (Sg.)",
+    "meaning": "mạng"
+  },
+  {
+    "lektion": "10.0",
+    "word": "durch",
+    "meaning": "qua"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Feierabend, -e",
+    "meaning": "hết giờ làm, giờ nghỉ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Urlaub nehmen",
+    "meaning": "nghỉ phép"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Berufe",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Händler, -",
+    "meaning": "thương gia, thương nhân"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Händlerin, -nen",
+    "meaning": "thương gia, thương nhân nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "verkaufen",
+    "meaning": "bán"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Ware, -n",
+    "meaning": "hàng hóa"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Künstler, -",
+    "meaning": "nghệ sĩ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Künstlerin, -nen",
+    "meaning": "nghệ sĩ nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "malen",
+    "meaning": "vẽ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Professor, -en",
+    "meaning": "giáo sư"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Professorin, -nen",
+    "meaning": "giáo sư nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Segellehrer,-",
+    "meaning": "GV hướng dẫn chèo thuyền"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Segellehrerin, -nen",
+    "meaning": "Gv hướng dẫn chèo thuyền nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "segeln",
+    "meaning": "chèo thuyền"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Sekretär, -e",
+    "meaning": "thư ký"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Sekretärin, -nen",
+    "meaning": "thư ký nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "betreuen",
+    "meaning": "săn sóc, chăm nom"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Hotelchef, -s",
+    "meaning": "chủ khách sạn"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Hotelchefin, -nen",
+    "meaning": "chủ khách sạn nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Arbeitsorte",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Baustelle, -n",
+    "meaning": "công trường"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Computerfirma, -firmen",
+    "meaning": "công ty máy tính"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Kaufhaus, -ä,er",
+    "meaning": "cửa hàng bách hóa"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Werkstatt, - ä,e",
+    "meaning": "xưởng"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Studium",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Studium, Studien",
+    "meaning": "học đại học"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Semester, -",
+    "meaning": "học kỳ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Unterricht (Sg.)",
+    "meaning": "tiết học, giờ học"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Prüfung, -en",
+    "meaning": "bài kiểm tra, kỳ thi"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Statistik, -en",
+    "meaning": "thống kê"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Liste, -n",
+    "meaning": "danh sách"
+  },
+  {
+    "lektion": "10.0",
+    "word": "fleißig",
+    "meaning": "chăm chỉ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "vorbei sein",
+    "meaning": "qua , đã qua rồi"
+  },
+  {
+    "lektion": "10.0",
+    "word": "am Telefon",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Anruf, -e",
+    "meaning": "cuộc gọi"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Anschluss, - ü,e",
+    "meaning": "sự kết nối"
+  },
+  {
+    "lektion": "10.0",
+    "word": "besetzt",
+    "meaning": "máy bận"
+  },
+  {
+    "lektion": "10.0",
+    "word": "melden",
+    "meaning": "trình báo, báo cáo"
+  },
+  {
+    "lektion": "10.0",
+    "word": "nachfragen",
+    "meaning": "hỏi (ai về cái gì)"
+  },
+  {
+    "lektion": "10.0",
+    "word": "verbinden",
+    "meaning": "kết nối, chuyển cuộc gọi"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Können Sie mich mit Frau Selmicz verbinden?",
+    "meaning": "Ngài có thể chuyển máy cho bà.."
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Durchwahl, -en",
+    "meaning": "số gọi"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Können Sie mir die Durchwahl von Frau Selmicz geben?",
+    "meaning": "Ngài có thể cho tôi xin số của bà...."
+  },
+  {
+    "lektion": "10.0",
+    "word": "Wie bitte?",
+    "meaning": "gì ạ?"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Auf Wiederhören.",
+    "meaning": "hẹn sớm nói chuyện lại"
+  },
+  {
+    "lektion": "10.0",
+    "word": "Veranstaltungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Veranstaltung, -en",
+    "meaning": "sự kiện"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Karussell, -e",
+    "meaning": "vòng đu quay"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Weihnachsmarkt, - ä,e",
+    "meaning": "chợ giáng sinh"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Attraktion, -en",
+    "meaning": "hấp dẫn"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Bühne, -n",
+    "meaning": "sân khấu"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Statist, -en",
+    "meaning": "vai phụ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Statistin, -nen",
+    "meaning": "vai phụ nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Zuschauer, -",
+    "meaning": "khán giả"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Zuschauerin, -nen",
+    "meaning": "khán giả nữ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Oper, -n",
+    "meaning": "nhạc kịch opera"
+  },
+  {
+    "lektion": "10.0",
+    "word": "stattfinden, er findet statt",
+    "meaning": "có"
+  },
+  {
+    "lektion": "10.0",
+    "word": "andere wichtige Wörter und Wendungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Anfang, -ä,e",
+    "meaning": "sự bắt đầu"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Ende, -n",
+    "meaning": "sự kết thúc"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Heimat (Sg.)",
+    "meaning": "tổ quốc, quê hương"
+  },
+  {
+    "lektion": "10.0",
+    "word": "das Ausland (Sg.)",
+    "meaning": "nước ngoài"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Ehefrau, -en",
+    "meaning": "người vợ"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Ehemann, -ä,er",
+    "meaning": "người chồng"
+  },
+  {
+    "lektion": "10.0",
+    "word": "beide",
+    "meaning": "cả hai"
+  },
+  {
+    "lektion": "10.0",
+    "word": "berühmt",
+    "meaning": "nổi tiếng"
+  },
+  {
+    "lektion": "10.0",
+    "word": "eilig",
+    "meaning": "nhanh, khẩn cấp"
+  },
+  {
+    "lektion": "10.0",
+    "word": "freundlich",
+    "meaning": "thân thiện"
+  },
+  {
+    "lektion": "10.0",
+    "word": "leer",
+    "meaning": "trống rỗng, suông (lời hứa)"
+  },
+  {
+    "lektion": "10.0",
+    "word": "normal",
+    "meaning": "bình thường"
+  },
+  {
+    "lektion": "10.0",
+    "word": "fliegen, er fliegt, ist geflogen",
+    "meaning": "bay"
+  },
+  {
+    "lektion": "10.0",
+    "word": "früher",
+    "meaning": "sớm hơn, trước đây"
+  },
+  {
+    "lektion": "10.0",
+    "word": "insgesamt",
+    "meaning": "tổng cộng"
+  },
+  {
+    "lektion": "10.0",
+    "word": "kaum",
+    "meaning": "hầu như không"
+  },
+  {
+    "lektion": "10.0",
+    "word": "laufen",
+    "meaning": "chạy"
+  },
+  {
+    "lektion": "10.0",
+    "word": "letzte, letzter",
+    "meaning": "cuối cùng, vừa qua, mới nhất"
+  },
+  {
+    "lektion": "10.0",
+    "word": "wirklich",
+    "meaning": "thật sự"
+  },
+  {
+    "lektion": "10.0",
+    "word": "mal",
+    "meaning": "nhân (phép tính), lần"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Nachrichten (Pl.)",
+    "meaning": "tin tức, thời sự"
+  },
+  {
+    "lektion": "10.0",
+    "word": "die Radiosendung, -en",
+    "meaning": "chương trình radio"
+  },
+  {
+    "lektion": "10.0",
+    "word": "rund ums Jahr",
+    "meaning": "quanh năm"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Spaziergang, -ä,e",
+    "meaning": "buổi đi dạo"
+  },
+  {
+    "lektion": "10.0",
+    "word": "der Tennisplatz, -ä,e",
+    "meaning": "sân tennis"
+  },
+  {
+    "lektion": "10.0",
+    "word": "trainieren",
+    "meaning": "tập luyện"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Kleidung",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Kleidung (Sg.)",
+    "meaning": "quần áo (số ít)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Klamotten (Pl.)",
+    "meaning": "quần áo (số nhiều)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Hose, -n",
+    "meaning": "quần"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Jeans, -",
+    "meaning": "quần bò jeans"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das T-shirt, -s",
+    "meaning": "áo phông"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Hemd, -en",
+    "meaning": "áo sơ mi"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Pullover,- / der Pulli, -s",
+    "meaning": "áo len"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Sweatshirt, -s",
+    "meaning": "áo nỉ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Rock, -ö,e",
+    "meaning": "cái váy"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Bluse, -n",
+    "meaning": "áo sơ mi nữ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Kleid, -er",
+    "meaning": "áo váy"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Anzug, -ü,e",
+    "meaning": "comple, vest (đàn ông)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Karawatte, -n",
+    "meaning": "cà vạt"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Mantel, -ä",
+    "meaning": "áo khoác dài"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Jacke, -n",
+    "meaning": "áo khoác"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Schuh, -e",
+    "meaning": "giày"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Stiefel, -",
+    "meaning": "giày ống cao cổ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Mütze, -n",
+    "meaning": "mũ len (beanie)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Hut, - ü,e",
+    "meaning": "mũ (nói chung)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Schal, -s",
+    "meaning": "khăn dài"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Tuch, -ü,er",
+    "meaning": "khăn choàng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Tasche, -n",
+    "meaning": "túi"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Uhr, -en",
+    "meaning": "đồng hồ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Schmuck (Sg.)",
+    "meaning": "đồ trang sức"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Geschäfte",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Kleidergeschäfte, -e",
+    "meaning": "cửa hàng quần áo"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Kaufhaus, -ä,er",
+    "meaning": "cừa hàng bách hóa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Laden, -ä",
+    "meaning": "cửa hàng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Buchladen, -ä",
+    "meaning": "cừa hàng sách"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Secondhand-Laden, -ä",
+    "meaning": "cửa hàng đồ cũ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Shop, -s",
+    "meaning": "cửa hàng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "shoppen",
+    "meaning": "mua sắm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Kasse, -n",
+    "meaning": "quầy thu tiền"
+  },
+  {
+    "lektion": "11.0",
+    "word": "über Kleidung sprechen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Mode, -n",
+    "meaning": "mốt, thời trang"
+  },
+  {
+    "lektion": "11.0",
+    "word": "bequem",
+    "meaning": "thoải mái"
+  },
+  {
+    "lektion": "11.0",
+    "word": "eng",
+    "meaning": "hẹp, chật, sát, gần"
+  },
+  {
+    "lektion": "11.0",
+    "word": "weit",
+    "meaning": "rộng, xa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "kurz",
+    "meaning": "ngắn"
+  },
+  {
+    "lektion": "11.0",
+    "word": "lang",
+    "meaning": "dài"
+  },
+  {
+    "lektion": "11.0",
+    "word": "viel zu",
+    "meaning": "quá"
+  },
+  {
+    "lektion": "11.0",
+    "word": "besser",
+    "meaning": "tốt hơn"
+  },
+  {
+    "lektion": "11.0",
+    "word": "kaputt",
+    "meaning": "hỏng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "doof",
+    "meaning": "ngu, ngốc"
+  },
+  {
+    "lektion": "11.0",
+    "word": "also",
+    "meaning": "do đó, vì thế, nên là"
+  },
+  {
+    "lektion": "11.0",
+    "word": "tragen, er trägt, hat getragen",
+    "meaning": "mặc"
+  },
+  {
+    "lektion": "11.0",
+    "word": "stehen, er steht, hat gestanden",
+    "meaning": "đứng (đồ vật), hợp (quần áo)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "gefallen, er gefällt, hat gefallen",
+    "meaning": "thích"
+  },
+  {
+    "lektion": "11.0",
+    "word": "passen",
+    "meaning": "phù hợp, vừa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "meinen",
+    "meaning": "có ý, quan điểm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Was meinst du?",
+    "meaning": "ý bạn sao"
+  },
+  {
+    "lektion": "11.0",
+    "word": "anziehen",
+    "meaning": "mặc đồ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "ausziehen",
+    "meaning": "cởi đồ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "anprobieren",
+    "meaning": "thử đồ"
+  },
+  {
+    "lektion": "11.0",
+    "word": "empfehlen, er empfiehlt, hat empfohlen",
+    "meaning": "khuyên, gợi ý"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Kleidung online kaufen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "online",
+    "meaning": "hoạt động (MXH)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "entdecken",
+    "meaning": "phát hiện, khám phá, tìm ra"
+  },
+  {
+    "lektion": "11.0",
+    "word": "im Internet bestellen",
+    "meaning": "đặt đồ trên mạng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "kriegen",
+    "meaning": "lấy được, làm được, nắm bắt được"
+  },
+  {
+    "lektion": "11.0",
+    "word": "ankommen",
+    "meaning": "đến nơi"
+  },
+  {
+    "lektion": "11.0",
+    "word": "umtauschen",
+    "meaning": "đổi trả"
+  },
+  {
+    "lektion": "11.0",
+    "word": "zurückschicken",
+    "meaning": "gửi trả"
+  },
+  {
+    "lektion": "11.0",
+    "word": "nerven",
+    "meaning": "chọc tức, làm ai bực mình"
+  },
+  {
+    "lektion": "11.0",
+    "word": "im Kaufhaus",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Produkt, -e",
+    "meaning": "sản phẩm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Papier, -e",
+    "meaning": "giấy"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Kugelschreiber, -",
+    "meaning": "bút bi"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Bleistifft, -e",
+    "meaning": "bút chì"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Zeitschrift, -en",
+    "meaning": "tạp chí"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Kosmetik, -a",
+    "meaning": "mỹ phẩm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Parfüm, -e/-s",
+    "meaning": "nước hoa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Duschgel, -s",
+    "meaning": "sữa tắm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Kamera, -s",
+    "meaning": "máy quay, máy ảnh"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der USB-Stick, -s",
+    "meaning": "USB"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Haushalt, -e",
+    "meaning": "công việc nhà"
+  },
+  {
+    "lektion": "11.0",
+    "word": "praktisch",
+    "meaning": "tiện"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Untergeschoss, -e",
+    "meaning": "tầng hầm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Öffnungszeiten",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Öffnungszeiten ( Pl.)",
+    "meaning": "thời gian mở cửa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "öffnen",
+    "meaning": "mở"
+  },
+  {
+    "lektion": "11.0",
+    "word": "schließen, er schließt, hat geschlossen",
+    "meaning": "đóng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "täglich geöffnet von.. bis..",
+    "meaning": "hàng ngày mở từ..đến"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Von..bis..ist Cafe geschlossen",
+    "meaning": "từ.. đến.. là quán cafe đóng cửa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "auf sein",
+    "meaning": "mở cửa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "zu sein",
+    "meaning": "đóng cửa"
+  },
+  {
+    "lektion": "11.0",
+    "word": "zuhaben",
+    "meaning": "đang đóng"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Schild, -er",
+    "meaning": "bảng hiệu, biển quảng cáo"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Trendstadt Berlin",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Hauptstadt, -ä,e",
+    "meaning": "thủ đô"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Design, -s",
+    "meaning": "kiểu, thiết kế"
+  },
+  {
+    "lektion": "11.0",
+    "word": "(top)aktuell",
+    "meaning": "thịnh hành"
+  },
+  {
+    "lektion": "11.0",
+    "word": "kreativ",
+    "meaning": "sáng tạo"
+  },
+  {
+    "lektion": "11.0",
+    "word": "originell",
+    "meaning": "nguyên bản, độc đáo"
+  },
+  {
+    "lektion": "11.0",
+    "word": "attraktiv",
+    "meaning": "thu hút"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Architektur (Sg.)",
+    "meaning": "kiến trúc"
+  },
+  {
+    "lektion": "11.0",
+    "word": "das Souvenir, -s",
+    "meaning": "đồ lưu niệm"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Erfindung, -en",
+    "meaning": "sự phát minh"
+  },
+  {
+    "lektion": "11.0",
+    "word": "andere wichtige Wörter und Wendungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "11.0",
+    "word": "die Sache, -n",
+    "meaning": "đồ (vật), việc, điều (vấn đề)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der Hof, -ö,e",
+    "meaning": "sân, trại, cung điện"
+  },
+  {
+    "lektion": "11.0",
+    "word": "der/die Jungendliche, -n",
+    "meaning": "giới trẻ, những người trẻ tuổi"
+  },
+  {
+    "lektion": "11.0",
+    "word": "ausgehen, er geht aus, ist ausgegangen",
+    "meaning": "ra ngoài (đi dạo)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "fernsehen, er sieht fern, hat ferngesehen",
+    "meaning": "xem TV"
+  },
+  {
+    "lektion": "11.0",
+    "word": "einfach",
+    "meaning": "đơn giản"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Ich danke Ihnen.",
+    "meaning": "cảm ơn Ngài!"
+  },
+  {
+    "lektion": "11.0",
+    "word": "auf jeden Fall",
+    "meaning": "trong mọi trường hợp, nhất định"
+  },
+  {
+    "lektion": "11.0",
+    "word": "Quatsch!",
+    "meaning": "nhảm nhí"
+  },
+  {
+    "lektion": "11.0",
+    "word": "böse",
+    "meaning": "ác, dữ, giận (với ai)"
+  },
+  {
+    "lektion": "11.0",
+    "word": "gleich",
+    "meaning": "bằng nhau, như nhau, ngay lập tức"
+  },
+  {
+    "lektion": "11.0",
+    "word": "vorgestern",
+    "meaning": "ngày hôm trước"
+  },
+  {
+    "lektion": "11.0",
+    "word": "ohne",
+    "meaning": "không có, thiếu"
+  },
+  {
+    "lektion": "12.0",
+    "word": "Urlaub",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Badeurlaub, -e",
+    "meaning": "kì nghỉ ở bãi biển"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Campingurlaub, -e",
+    "meaning": "kì nghỉ cắm trại"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Stadturlaub, -e",
+    "meaning": "kỉ nghỉ ở thành phố"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Berg, -e",
+    "meaning": "núi"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Insel, -n",
+    "meaning": "đảo"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Sehenswürdigkeit, -en",
+    "meaning": "di tích (danh lam)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Stadtführung, -en",
+    "meaning": "chuyến thăm quan thành phố"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Strand, -ä,e",
+    "meaning": "bãi cát"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Zoo, -s",
+    "meaning": "sở thú"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Postkarte, -n",
+    "meaning": "bưu thiếp, bưu ảnh"
+  },
+  {
+    "lektion": "12.0",
+    "word": "Koffer packen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "einpacken",
+    "meaning": "gói (hàng)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Gepäck (Sg.)",
+    "meaning": "hành lý"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Reisetasche, -n",
+    "meaning": "túi du lịch"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Badeanzug, -ü,e",
+    "meaning": "đồ bơi"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Badehose, -n",
+    "meaning": "quần bơi"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Bikini, -s",
+    "meaning": "đồ bơi (hai mảnh)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Regenjacke, -n",
+    "meaning": "áo (khoác) mưa"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Regenschirm, -e",
+    "meaning": "cái ô"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Reiseführer, -",
+    "meaning": "hướng dẫn viên (du lịch)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Seife, -n",
+    "meaning": "bánh xà phòng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Sonnenbrille, -n",
+    "meaning": "kính râm"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Sonnencreme, -s",
+    "meaning": "kem chống nắng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Geschirr (Sg.)",
+    "meaning": "đồ dùng nấu bếp (bát,dĩa)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Schlafsack, -ä,e",
+    "meaning": "túi ngủ"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Zelt, -e",
+    "meaning": "cái lều"
+  },
+  {
+    "lektion": "12.0",
+    "word": "im Hotel",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Anmeldung, -en",
+    "meaning": "đăng ký khách sạn"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Ausweis, -e",
+    "meaning": "giấy chứng minh thư"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Papiere (Pl.)",
+    "meaning": "giấy chứng minh"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Pass, -ä,e",
+    "meaning": "hộ chiếu"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Doppelzimmer, -",
+    "meaning": "phòng đôi (2 giường)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Einzelzimmer, -",
+    "meaning": "phòng đơn (1 giường)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "reservieren",
+    "meaning": "đặt trước (phòng)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Rezeption, -en",
+    "meaning": "lễ tân"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Jugendherberge, -n",
+    "meaning": "kí túc xá sinh viên"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Pension, -en",
+    "meaning": "nhà trọ, lương hưu"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Karte, -n",
+    "meaning": "thẻ (tín dụng)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "übernachten",
+    "meaning": "qua đêm"
+  },
+  {
+    "lektion": "12.0",
+    "word": "unterwegs",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Reise, -n",
+    "meaning": "chuyến đi du lịch"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Flug, -ü,e",
+    "meaning": "chuyến bay"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Flughafen, -ä,e",
+    "meaning": "sân bay"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Bahnsteig, -e",
+    "meaning": "sân ga"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Gleis, -e",
+    "meaning": "đường ray, đường sân ga"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Haltestelle, -n",
+    "meaning": "điểm dừng (xe bus), bến"
+  },
+  {
+    "lektion": "12.0",
+    "word": "einsteigen, er steigt ein, ist eingestiegen",
+    "meaning": "lên (tàu)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "umsteigen, er steigt um, ist umgestiegen",
+    "meaning": "chuyển (tàu)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "aussteigen, er steigt aus, ist ausgestiegen",
+    "meaning": "xuống (tàu)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "abfahren, er fährt ab, ist abgefahren",
+    "meaning": "đi khỏi (tàu), lên đường (bằng xe)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "zurückfahren, er fährt zurück, ist zurückgefahren",
+    "meaning": "đi về (bằng xe)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "verpassen",
+    "meaning": "lỡ (tàu)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Abfahrt, -en",
+    "meaning": "sự khởi hành"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Ankunft, -ü,e",
+    "meaning": "sự đến nơi (bằng xe), sự hạ cánh"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Nummer, -n",
+    "meaning": "số"
+  },
+  {
+    "lektion": "12.0",
+    "word": "benutzen",
+    "meaning": "sử dụng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "alle",
+    "meaning": "tất cả"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Ausgang, -ä,e",
+    "meaning": "lối ra (nhà..)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Platz, -ä,e",
+    "meaning": "quảng trường, nơi, chỗ, địa vị"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Ecke, -n",
+    "meaning": "góc"
+  },
+  {
+    "lektion": "12.0",
+    "word": "liegen, er liegt, hat gelegen",
+    "meaning": "nằm"
+  },
+  {
+    "lektion": "12.0",
+    "word": "außerhalb",
+    "meaning": "ngoài"
+  },
+  {
+    "lektion": "12.0",
+    "word": "etwas",
+    "meaning": "một vài"
+  },
+  {
+    "lektion": "12.0",
+    "word": "gegenüber",
+    "meaning": "đối diện, đối với, so với"
+  },
+  {
+    "lektion": "12.0",
+    "word": "Wetter",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Sonne (Sg.)",
+    "meaning": "mặt trời"
+  },
+  {
+    "lektion": "12.0",
+    "word": "sonnig",
+    "meaning": "nắng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "scheinen, er scheint, hat geschienen",
+    "meaning": "chiếu (nắng)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Hitze (Sg.)",
+    "meaning": "sự nóng bức, trời nóng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Wolke, -n",
+    "meaning": "mây (trời)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "bewölkt",
+    "meaning": "có mây, nhiều mây"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Regen (Sg.)",
+    "meaning": "cơn mưa"
+  },
+  {
+    "lektion": "12.0",
+    "word": "regnen",
+    "meaning": "(trời) mưa"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Schnee (Sg.)",
+    "meaning": "tuyết"
+  },
+  {
+    "lektion": "12.0",
+    "word": "schneien",
+    "meaning": "tuyết rơi"
+  },
+  {
+    "lektion": "12.0",
+    "word": "...Grad minus/plus",
+    "meaning": "(nhiệt) độ (âm/dương)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Wind, -e",
+    "meaning": "gió"
+  },
+  {
+    "lektion": "12.0",
+    "word": "windig",
+    "meaning": "trời gió,có gió"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Wetterbericht, -e",
+    "meaning": "bản tin thời tiết"
+  },
+  {
+    "lektion": "12.0",
+    "word": "Himmelsrichtungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Himmelsrichtung, -en",
+    "meaning": "bốn phương"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Norden (Sg.)",
+    "meaning": "hướng Bắc"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Osten (Sg.)",
+    "meaning": "hướng Đông"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Süden (Sg.)",
+    "meaning": "hướng Nam"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Westen (Sg.)",
+    "meaning": "hướng Tây"
+  },
+  {
+    "lektion": "12.0",
+    "word": "andere wichtige Wörter und Wendungen",
+    "meaning": "nan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "denn",
+    "meaning": "vì (giải thích cho vế trước)"
+  },
+  {
+    "lektion": "12.0",
+    "word": "erst",
+    "meaning": "vừa, mới"
+  },
+  {
+    "lektion": "12.0",
+    "word": "zum Schluss",
+    "meaning": "cuối cùng, kết thúc"
+  },
+  {
+    "lektion": "12.0",
+    "word": "unten",
+    "meaning": "ở dưới, dưới"
+  },
+  {
+    "lektion": "12.0",
+    "word": "vorne",
+    "meaning": "ở phía trước"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Kultur (Sg.)",
+    "meaning": "văn hóa"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Kunst, -ü,e",
+    "meaning": "nghệ thuật, mỹ thuật, kỹ năng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Landschaft, -en",
+    "meaning": "phong cảnh, cảnh quan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "das Dorf, -ö,er",
+    "meaning": "làng"
+  },
+  {
+    "lektion": "12.0",
+    "word": "spazieren gehen",
+    "meaning": "đi dạo"
+  },
+  {
+    "lektion": "12.0",
+    "word": "gehören",
+    "meaning": "thuộc về"
+  },
+  {
+    "lektion": "12.0",
+    "word": "sauber",
+    "meaning": "sạch"
+  },
+  {
+    "lektion": "12.0",
+    "word": "froh",
+    "meaning": "vui mừng, hân hoan"
+  },
+  {
+    "lektion": "12.0",
+    "word": "wunderbar",
+    "meaning": "tuyệt vời"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Traum, -ä,e",
+    "meaning": "giấc mơ"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der/die Bekannte, -n",
+    "meaning": "người quen"
+  },
+  {
+    "lektion": "12.0",
+    "word": "die Tante, -n",
+    "meaning": "cô, dì, bác gái"
+  },
+  {
+    "lektion": "12.0",
+    "word": "Auskunft geben",
+    "meaning": "đưa thông tin"
+  },
+  {
+    "lektion": "12.0",
+    "word": "der Vorschlag, -ä,e",
+    "meaning": "lời đề nghị, đề xuất"
+  },
+  {
+    "lektion": "12.0",
+    "word": "wecken",
+    "meaning": "đánh thức, kích thích"
+  },
+  {
+    "lektion": "12.0",
+    "word": "wünschen",
+    "meaning": "chúc (ai điều gì)"
+  }
+]
